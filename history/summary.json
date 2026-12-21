@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 272,
-    "timeDay": 196,
-    "timeWeek": 227,
-    "timeMonth": 241,
+    "timeDay": 185,
+    "timeWeek": 202,
+    "timeMonth": 237,
     "timeYear": 272,
     "dailyMinutesDown": {
       "2026-08-25": 369
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
-    "time": 574,
-    "timeDay": 253,
-    "timeWeek": 227,
-    "timeMonth": 209,
-    "timeYear": 574,
+    "time": 571,
+    "timeDay": 106,
+    "timeWeek": 207,
+    "timeMonth": 207,
+    "timeYear": 571,
     "dailyMinutesDown": {
       "2026-08-25": 369
     }
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.domilia.ca.ico",
     "slug": "api",
     "status": "up",
-    "uptime": "99.82%",
+    "uptime": "99.83%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.82%",
-    "time": 321,
-    "timeDay": 245,
-    "timeWeek": 221,
-    "timeMonth": 207,
-    "timeYear": 321,
+    "uptimeYear": "99.83%",
+    "time": 320,
+    "timeDay": 130,
+    "timeWeek": 205,
+    "timeMonth": 205,
+    "timeYear": 320,
     "dailyMinutesDown": {
       "2026-08-25": 383
     }
@@ -70,11 +70,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
-    "time": 161,
-    "timeDay": 254,
-    "timeWeek": 210,
-    "timeMonth": 178,
-    "timeYear": 161,
+    "time": 160,
+    "timeDay": 65,
+    "timeWeek": 180,
+    "timeMonth": 175,
+    "timeYear": 160,
     "dailyMinutesDown": {
       "2026-08-25": 369
     }
